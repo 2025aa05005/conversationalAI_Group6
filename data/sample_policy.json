@@ -1,0 +1,41 @@
+{
+  "policy_name": "MRRA Fictional Sample Policy v1.0",
+  "notice": "Illustrative educational data only; not a real provider policy or legal guidance.",
+  "default_checklist": [
+    "Confirm the provider's current records-request form",
+    "Confirm identity and authority requirements directly with the provider",
+    "Confirm any applicable fees and processing timelines",
+    "Confirm the provider supports the selected delivery method"
+  ],
+  "checklist_by_record_type": {
+    "lab reports": [
+      "Identify the laboratory or department if known",
+      "Confirm the requested test-result date range",
+      "Confirm whether associated interpretation notes are also needed",
+      "Confirm provider form, identity requirements, fees and delivery options"
+    ],
+    "clinical notes": [
+      "Specify the clinic or treating department if known",
+      "Confirm the requested visit/date range",
+      "Confirm whether progress notes and consultation notes are included",
+      "Confirm provider form, identity requirements, fees and delivery options"
+    ],
+    "imaging reports": [
+      "Specify imaging modality or body region if known",
+      "Confirm whether reports only or images are also requested",
+      "Confirm the requested date range",
+      "Confirm provider form, identity requirements, fees and delivery options"
+    ],
+    "discharge summaries": [
+      "Identify the facility or admission if known",
+      "Confirm admission/discharge date range",
+      "Confirm whether related discharge instructions are required",
+      "Confirm provider form, identity requirements, fees and delivery options"
+    ],
+    "complete medical record": [
+      "Clarify the departments and date range with the provider",
+      "Confirm exclusions or separately stored record categories",
+      "Confirm provider form, identity requirements, fees and delivery options"
+    ]
+  }
+}
