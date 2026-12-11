@@ -1,0 +1,29 @@
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_complete_request_builds_checklist (test_assistant.TestMedicalRecordsAssistant.test_complete_request_builds_checklist) ... ok
+test_delivery_correction (test_assistant.TestMedicalRecordsAssistant.test_delivery_correction) ... ok
+test_empty_input_handled (test_assistant.TestMedicalRecordsAssistant.test_empty_input_handled) ... ok
+test_future_end_date_rejected (test_assistant.TestMedicalRecordsAssistant.test_future_end_date_rejected) ... ok
+test_invalid_calendar_date_rejected (test_assistant.TestMedicalRecordsAssistant.test_invalid_calendar_date_rejected) ... ok
+test_missing_dates_prompts (test_assistant.TestMedicalRecordsAssistant.test_missing_dates_prompts) ... ok
+test_missing_delivery_prompts (test_assistant.TestMedicalRecordsAssistant.test_missing_delivery_prompts) ... ok
+test_missing_record_type_prompts (test_assistant.TestMedicalRecordsAssistant.test_missing_record_type_prompts) ... ok
+test_record_type_correction_preserves_other_fields (test_assistant.TestMedicalRecordsAssistant.test_record_type_correction_preserves_other_fields) ... ok
+test_reset_clears_state (test_assistant.TestMedicalRecordsAssistant.test_reset_clears_state) ... ok
+test_reversed_date_range_rejected (test_assistant.TestMedicalRecordsAssistant.test_reversed_date_range_rejected) ... ok
+test_start_creates_conversation (test_assistant.TestMedicalRecordsAssistant.test_start_creates_conversation) ... ok
+test_unrecognized_input_does_not_fill_slot (test_assistant.TestMedicalRecordsAssistant.test_unrecognized_input_does_not_fill_slot) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
